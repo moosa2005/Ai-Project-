@@ -24,5 +24,3 @@ temp_out_*
 
 # OS metadata
 .DS_Store
-
-weights/license_plate_detector.pt
