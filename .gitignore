@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Output directories & files
+output/
+temp_in_*
+temp_out_*
+*.avi
+*.mp4
+*.jpg
+*.json
+!config.json
+
+# Environment secrets
+.env
+
+# OS metadata
+.DS_Store
+
+weights/license_plate_detector.pt

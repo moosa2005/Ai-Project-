@@ -1,0 +1,51 @@
+{
+  "source": {
+    "type": "video",
+    "path": "ANPR_Video.mp4",
+    "fps_to_process": 5
+  },
+
+  "yolo": {
+    "model_path": "weights/license_plate_detector.pt",
+    "confidence": 0.45,
+    "iou_threshold": 0.5,
+    "classes": [0],
+    "imgsz": 640
+  },
+
+  "ocr": {
+    "tier1_min_pct": 80,
+    "tier2_min_pct": 50,
+    "resize_min_dim": 1200,
+    "resize_max_dim": 4000
+  },
+
+  "output": {
+    "save_dir": "output",
+    "json_file": "output/records.json",
+    "annotated_video": "output/annotated.avi",
+    "save_annotated_frames": false,
+    "frames_dir": "output/frames",
+    "display": false,
+    "display_scale": 1.0
+  },
+
+  "visualization": {
+    "bbox_color_plate": [0, 255, 0],
+    "bbox_thickness": 2,
+    "font_scale": 0.6,
+    "font_thickness": 2,
+    "label_bg_alpha": 0.55,
+    "tier_colors": {
+      "1": [0, 191, 255],
+      "2": [60, 179, 113],
+      "3": [255, 99, 71]
+    }
+  },
+
+  "retention": {
+    "cleanup_interval_seconds": 300,
+    "file_max_age_seconds": 900,
+    "session_timeout_seconds": 300
+  }
+}
